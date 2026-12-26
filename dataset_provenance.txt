@@ -1,0 +1,6 @@
+Dataset: First LHAASO Gamma-Ray Source Catalog
+Original DOI: 10.12149/100752
+Original source: National Astronomical Data Center
+Mirror: https://github.com/gammapy/gammapy-data
+Mirror commit: ee0df6ec99ae854b4f6ced884574782103e0d7b5
+SHA-256: 6837197b23fc3a7a3d9f69d76a22b643c933057ae7a54fcecb4d5a34e3bf4d10
